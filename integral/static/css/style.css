@@ -84,6 +84,10 @@ math[display="block"] { margin: 1em 0; font-size: 1.1em; }
 .soon { color: var(--faint); }
 .soon::after { content: " (soon)"; font-weight: 400; font-size: 0.85em; }
 
+/* The video above the claim: the full text column (800px), at the 16:9 of the video. Its
+   background is white like the page, so a faint shadow shows its rounded frame. */
+.teaser { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 2.4em auto 0; border-radius: 16px; background: #fff; box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08); }
+
 /* The claim the page is about, then the core idea in two sentences. */
 .claim { margin: 2.2em auto 0; max-width: 700px; font-size: 1.4em; line-height: 1.3; font-weight: 550; letter-spacing: -0.01em; text-wrap: balance; }
 .lede { margin: 0.9em auto 0; max-width: 700px; color: var(--soft); font-style: italic; text-wrap: pretty; }
