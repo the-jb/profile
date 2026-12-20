@@ -8,7 +8,7 @@ He studies how neural models acquire, represent, and leverage knowledge about th
 
 - **Let Vision-Language Models Generate Images through Their Representations**. [[arXiv](https://arxiv.org/abs/2611.31237)] [[project page](https://thejb.ai/integral/)] \
 **JB Kim**, [Byungwoo Jeon](https://rootyjeon.github.io/), [Kyungmin Lee](https://kyungmnlee.github.io/), Hyeonmo Kang, [Cheonbok Park](https://cbokpark.github.io/), Shinyoung Joo, [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html), [Jeonghoon Kim](https://penpaperkeycode.github.io/). \
-  *arXiv preprint.  2026*
+  In *The Fifteenth International Conference on Learning Representations* (ICLR), 2027
 
 - **HyperCLOVA X 8B Omni**. [[arXiv](https://arxiv.org/abs/2601.01792)] [[model](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B)] \
   NAVER Cloud HyperCLOVA X Team \
@@ -16,7 +16,7 @@ He studies how neural models acquire, represent, and leverage knowledge about th
 
 - [**ATHENA: Mathematical Reasoning with Thought Expansion**](https://aclanthology.org/2023.emnlp-main.1014/). [[arXiv](https://arxiv.org/abs/2311.01036)] [[code](https://github.com/the-jb/athena-math)] \
 **JB Kim**, [Hazel Kim](https://hazelhkim.github.io/), [Joonghyuk Hahn](https://peer0.github.io/), [Yo-Sub Han](https://toc.yonsei.ac.kr/~emmous/). \
-  In *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing* (EMNLP 2023), 16315–16327, 2023
+  In *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing* (EMNLP), 16315–16327, 2023
 
 ---
 

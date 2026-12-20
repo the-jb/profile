@@ -74,6 +74,8 @@ math[display="block"] { margin: 1em 0; font-size: 1.1em; }
 /* Hero */
 .hero { padding: 3.6em 0 3.2em; text-align: center; }
 .brand { margin: 0 0 0.3em; font-size: 1.5em; line-height: 1.2; }
+.venue { margin: 0.6em 0 0; font-size: 1.1em; font-weight: 550; color: var(--ink); }
+.venue span { color: var(--accent); }
 .authors { margin: 1.5em 0 0.3em; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.1em 1.1em; }
 .authors span { white-space: nowrap; }
 .affiliations { margin: 0.3em 0; color: var(--soft); }
@@ -81,6 +83,12 @@ math[display="block"] { margin: 1em 0; font-size: 1.1em; }
 
 .links { margin: 1.4em 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.2em 1.4em; font-weight: 550; }
 .links.left { justify-content: flex-start; margin-top: 0; }
+/* An icon before each resource link, drawn in the link's own color through a mask. */
+.links a.icon::before { content: ""; display: inline-block; width: 1.05em; height: 1.05em; margin-right: 0.35em; vertical-align: -0.17em; background-color: currentColor; -webkit-mask: var(--icon) no-repeat center / contain; mask: var(--icon) no-repeat center / contain; }
+.links a.paper { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6M16 13H8M16 17H8M10 9H8'/%3E%3C/svg%3E"); }
+.links a.code { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 18l6-6-6-6M8 6l-6 6 6 6'/%3E%3C/svg%3E"); }
+.links a.model { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z'/%3E%3Cpath d='M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12'/%3E%3C/svg%3E"); }
+.links a.bibtex { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 21c3 0 7-1 7-8V5c0-1.25-.76-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 0-1 1v3c0 1 0 1 1 1zM15 21c3 0 7-1 7-8V5c0-1.25-.76-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z'/%3E%3C/svg%3E"); }
 .soon { color: var(--faint); }
 .soon::after { content: " (soon)"; font-weight: 400; font-size: 0.85em; }
 
