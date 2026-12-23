@@ -6,6 +6,10 @@ He studies how neural models acquire, represent, and leverage knowledge about th
 
 # Selected Publications
 
+- **Video KV Cache Compression via Coverage-Aware Selection**. [[arXiv](https://arxiv.org/abs/2612.31482)] [[project page](https://kwkimonline.github.io/cask/)] \
+[Kunwoong Kim](https://kwkimonline.github.io/), **JB Kim**, [Suhyeok Jang](https://suhyeok-jang.github.io/), [Woomin Song](https://woominsong.github.io/), [Sihyun Yu](https://sihyun.me/), [Daewon Choi](https://choidae1.github.io/), [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html). \
+  *Preprint. 2026*
+
 - **Let Vision-Language Models Generate Images through Their Representations**. [[arXiv](https://arxiv.org/abs/2611.31237)] [[project page](https://thejb.ai/integral/)] \
 **JB Kim**, [Byungwoo Jeon](https://rootyjeon.github.io/), [Kyungmin Lee](https://kyungmnlee.github.io/), Hyeonmo Kang, [Cheonbok Park](https://cbokpark.github.io/), Shinyoung Joo, [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html), [Jeonghoon Kim](https://penpaperkeycode.github.io/). \
   In *The Fifteenth International Conference on Learning Representations* (ICLR), 2027
