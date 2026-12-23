@@ -1,4 +1,4 @@
-**JB** is currently a PhD student at [KAIST AI](https://gsai.kaist.ac.kr/), advised by [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html). During his PhD, he was an AI resident at [NAVER Cloud](https://www.navercloudcorp.com/). Before joining KAIST, JB led AI research for patent analysis and retrieval at Tanalysis. He received his master’s degree in Artificial Intelligence from Yonsei University, where he studied formal languages and their neural representations under [Yo-Sub Han](https://toc.yonsei.ac.kr/~emmous/). Prior to his journey into AI research, JB worked as a software engineer at Samsung Electronics.
+**JB** is currently a PhD student at [KAIST AI](https://gsai.kaist.ac.kr/), advised by [Jinwoo Shin](https://agilab.kaist.ac.kr/shin.html). During his PhD, he was an AI resident at [NAVER Cloud](https://www.navercloudcorp.com/). Before joining KAIST, JB led AI research for patent analysis and retrieval at Tanalysis. He received his master’s degree in Artificial Intelligence from Yonsei University, where he studied formal languages and their neural representations under [Yo-Sub Han](https://toc.yonsei.ac.kr/~emmous/). Prior to his journey into AI research, JB worked as a software engineer at Samsung Electronics.
 
 He studies how neural models acquire, represent, and leverage knowledge about the world. His current research focuses on multimodal representation learning and unified generative modeling, with the goal of building foundation models that can understand and predict the world.
 
@@ -7,11 +7,11 @@ He studies how neural models acquire, represent, and leverage knowledge about th
 # Selected Publications
 
 - **Video KV Cache Compression via Coverage-Aware Selection**. [[arXiv](https://arxiv.org/abs/2612.31482)] [[project page](https://kwkimonline.github.io/cask/)] \
-[Kunwoong Kim](https://kwkimonline.github.io/), **JB Kim**, [Suhyeok Jang](https://suhyeok-jang.github.io/), [Woomin Song](https://woominsong.github.io/), [Sihyun Yu](https://sihyun.me/), [Daewon Choi](https://choidae1.github.io/), [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html). \
+[Kunwoong Kim](https://kwkimonline.github.io/), **JB Kim**, [Suhyeok Jang](https://suhyeok-jang.github.io/), [Woomin Song](https://woominsong.github.io/), [Sihyun Yu](https://sihyun.me/), [Daewon Choi](https://choidae1.github.io/), [Jinwoo Shin](https://agilab.kaist.ac.kr/shin.html). \
   *Preprint. 2026*
 
 - **Let Vision-Language Models Generate Images through Their Representations**. [[arXiv](https://arxiv.org/abs/2611.31237)] [[project page](https://thejb.ai/integral/)] \
-**JB Kim**, [Byungwoo Jeon](https://rootyjeon.github.io/), [Kyungmin Lee](https://kyungmnlee.github.io/), Hyeonmo Kang, [Cheonbok Park](https://cbokpark.github.io/), Shinyoung Joo, [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html), [Jeonghoon Kim](https://penpaperkeycode.github.io/). \
+**JB Kim**, [Byungwoo Jeon](https://rootyjeon.github.io/), [Kyungmin Lee](https://kyungmnlee.github.io/), Hyeonmo Kang, [Cheonbok Park](https://cbokpark.github.io/), Shinyoung Joo, [Jinwoo Shin](https://agilab.kaist.ac.kr/shin.html), [Jeonghoon Kim](https://penpaperkeycode.github.io/). \
   In *The Fifteenth International Conference on Learning Representations* (ICLR), 2027
 
 - **HyperCLOVA X 8B Omni**. [[arXiv](https://arxiv.org/abs/2601.01792)] [[model](https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B)] \
@@ -29,7 +29,7 @@ He studies how neural models acquire, represent, and leverage knowledge about th
 
 - **Ph.D. in Artificial Intelligence, [KAIST](https://kaist.ac.kr/).
   <span class="date" style="display: unset; white-space: nowrap;">'25 ~ Present</span>** \
-  (Advisor: [Jinwoo Shin](https://alinlab.kaist.ac.kr/shin.html))
+  (Advisor: [Jinwoo Shin](https://agilab.kaist.ac.kr/shin.html))
 
 - AI Resident, [NAVER Cloud](https://www.navercloudcorp.com/).
   <span class="date" style="display: unset; white-space: nowrap;">'25 ~ '26</span>
